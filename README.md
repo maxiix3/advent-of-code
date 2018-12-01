@@ -1,8 +1,9 @@
 Advent of Code
 ==============
 
-For the uninitiated, [Advent of Code](http://adventofcode.com/2015) is a series of
+This is my solutions for the  [Advent of Code](http://adventofcode.com/) challenges.
+
+For the uninitiated, [Advent of Code](http://adventofcode.com/) is a series of
 programming challenges, a new one is released each day until Dec. 25th.
 
-Here is my solution coded in python
-
+As always I am to lazy to use something else than python.
